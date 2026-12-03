@@ -1,0 +1,2 @@
+% Find vehicles for a trip, including transfers between stages in the same city:
+% trip(Vehicles, ruiru, athi_river).
